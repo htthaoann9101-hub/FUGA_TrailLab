@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trail Lab · Kailas FUGA Vietnam</title>
 <style>
-:root{--bg:#0a0a0b;--card:#141416;--line:#2c2c31;--pink:#ef41bf;--pink2:#dd39ab;--lime:#c5f032;--text:#fff;--mute:#a9a9b2}
+:root{--bg:#060a14;--card:#14264d;--line:#2f4a85;--pink:#2f63d9;--pink2:#244fb8;--lime:#8fb8ff;--text:#fff;--mute:#a8b8da}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font:16px/1.5 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:0 16px 48px}
+body{background:radial-gradient(ellipse at 50% -10%,#1d3a7a 0,#0a1530 45%,var(--bg) 75%) fixed;color:var(--text);font:16px/1.5 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:0 16px 48px}
 main{max-width:520px;margin:0 auto}
 header{padding:28px 0 18px;text-align:center}
 header img{height:auto;width:min(170px,50%)}
@@ -22,8 +22,8 @@ h2{font-size:18px;margin-bottom:4px}
 h3{font-size:13px;color:var(--lime);text-transform:uppercase;letter-spacing:.08em;margin:22px 0 0}
 p.sub{color:var(--mute);font-size:14px}
 label.f,.q{display:block;margin-top:16px;font-weight:600;font-size:14px}
-label.f b,.q b{color:var(--pink)}
-input[type=text],input[type=tel],input[type=email],input[type=url],textarea{width:100%;margin-top:6px;background:#0d0d0f;border:1px solid var(--line);color:#fff;border-radius:12px;padding:13px;font-family:inherit;font-size:16px}
+label.f b,.q b{color:var(--lime)}
+input[type=text],input[type=tel],input[type=email],input[type=url],textarea{width:100%;margin-top:6px;background:#0b1630;border:1px solid var(--line);color:#fff;border-radius:12px;padding:13px;font-family:inherit;font-size:16px}
 input:focus,textarea:focus{outline:2px solid var(--pink);border-color:transparent}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .chips label{cursor:pointer}
@@ -47,13 +47,13 @@ button.main{width:100%;margin-top:20px;border:0;border-radius:99px;padding:15px;
 button.main:disabled{opacity:.5;cursor:wait}
 button.ghost{width:100%;margin-top:10px;background:none;border:1px solid var(--line);color:#fff;border-radius:99px;padding:12px;font-family:inherit;font-weight:600;font-size:14px;cursor:pointer}
 .err{color:#ff8a8a;font-size:14px;margin-top:12px;min-height:1px}
-.code{font:900 36px/1.2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;color:var(--pink);border:2px dashed var(--pink);border-radius:16px;text-align:center;padding:18px 6px;margin:16px 0}
+.code{font:900 36px/1.2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;color:var(--lime);border:2px dashed var(--lime);border-radius:16px;text-align:center;padding:18px 6px;margin:16px 0}
 dl{margin-top:12px}
 dl div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:10px 0;font-size:14px}
 dt{color:var(--mute)}dd{text-align:right;font-weight:600;word-break:break-word}
 .center{text-align:center}
 .big{font-size:52px;color:var(--lime);font-weight:900}
-.demo{background:#3d1432;border:1px solid var(--pink);border-radius:12px;padding:10px;font-size:13px;margin-bottom:14px;text-align:center}
+.demo{background:#102248;border:1px solid var(--pink);border-radius:12px;padding:10px;font-size:13px;margin-bottom:14px;text-align:center}
 a{color:var(--pink)}
 </style>
 </head>
@@ -130,7 +130,7 @@ async function showBorrow(){
   catch(e){ view(`<div class="card center"><p>Không tải được kho giày.</p><p class="sub" style="margin-top:8px;word-break:break-word">Chi tiết: ${esc(e.userMessage||e.message||e)}</p><button class="ghost" onclick="showBorrow()">Thử lại</button></div>`); return; }
   const total = m => Object.values(stock[m]).reduce((a,b)=>a+b,0);
   view(`<form id="bf" class="card">
-    <h2>Đăng ký mượn giày</h2><p class="sub">Mục có dấu <b style="color:var(--pink)">*</b> là bắt buộc.</p>
+    <h2>Đăng ký mượn giày</h2><p class="sub">Mục có dấu <b style="color:var(--lime)">*</b> là bắt buộc.</p>
     <label class="f">Họ và tên <b>*</b><input type="text" name="name" required autocomplete="name"></label>
     <label class="f">Số điện thoại <b>*</b><input type="tel" name="phone" required pattern="0[0-9]{9}" title="10 số, bắt đầu bằng 0" inputmode="numeric" autocomplete="tel"></label>
     <label class="f">Email <b>*</b><input type="email" name="email" required autocomplete="email"></label>
